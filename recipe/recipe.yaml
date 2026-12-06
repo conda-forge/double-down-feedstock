@@ -23,7 +23,7 @@ source:
     - x86-only-intrinsics.patch
 
 build:
-  number: 2
+  number: 3
   skip: win
   script:
     - cmake ${CMAKE_ARGS} -DCMAKE_INSTALL_PREFIX=$PREFIX -S source -B build
